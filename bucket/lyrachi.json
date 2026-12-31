@@ -1,12 +1,12 @@
 {
-    "version": "0.7.0",
+    "version": "0.8.0",
     "description": "Synchronized lyrics with animated visual stages in your terminal",
     "homepage": "https://github.com/ikhsan3adi/lyrachi",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ikhsan3adi/lyrachi/releases/download/v0.7.0/lyrachi-v0.7.0-x86_64-pc-windows-msvc.zip",
-            "hash": "f9870082c3fdfee69fe04a9f4a6be2081e707869f6a48b85894f65aab12a85d1"
+            "url": "https://github.com/ikhsan3adi/lyrachi/releases/download/v0.8.0/lyrachi-v0.8.0-x86_64-pc-windows-msvc.zip",
+            "hash": "e9aaaa99ea9cc777f2c91204369593dfcf121db68f8fb3d8c864f09926b69d49"
         }
     },
     "bin": "lyrachi.exe",
